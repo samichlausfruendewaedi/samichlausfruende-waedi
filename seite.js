@@ -13,6 +13,8 @@
     D.hausbesucheDatenMitStatus = D.hausbesucheTage.map(function (t) {
       return voll.indexOf(t) > -1 ? t + " – ausgebucht" : t;
     }).join("\n");
+    // Alle Tage voll: Anmeldung für Hausbesuche überall ausblenden, Hinweis «ausgebucht» zeigen
+    D.hausbesucheAlleVoll = D.hausbesucheTage.length > 0 && D.hausbesucheTage.every(function (t) { return voll.indexOf(t) > -1; });
   }
   document.documentElement.classList.add("js");
   // Kopf und Fusszeile stehen fest in jeder Seite (Menü funktioniert so auch ohne JavaScript).
