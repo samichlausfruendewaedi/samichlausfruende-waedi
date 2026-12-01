@@ -16,6 +16,10 @@
     // Alle Tage voll: Anmeldung für Hausbesuche überall ausblenden, Hinweis «ausgebucht» zeigen
     D.hausbesucheAlleVoll = D.hausbesucheTage.length > 0 && D.hausbesucheTage.every(function (t) { return voll.indexOf(t) > -1; });
   }
+  // Anmeldung geschlossen: «ausgebucht»-Hinweise weg, stattdessen «geschlossen»
+  if (D.anmeldungGeschlossen) D.hausbesucheAlleVoll = false;
+  // Anmeldung läuft: Datum erreicht und nicht geschlossen
+  D.anmeldungLaeuft = !D.anmeldungAb && !D.anmeldungGeschlossen;
   document.documentElement.classList.add("js");
   // Kopf und Fusszeile stehen fest in jeder Seite (Menü funktioniert so auch ohne JavaScript).
   // Hier kommt nur der Menüknopf für das Handy dazu.

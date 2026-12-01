@@ -12,6 +12,10 @@ window.DATEN = {
   anmeldungAb: "1. November 2026",
   anmeldungAbDatum: "2026-11-01",
 
+  // Anmeldung geschlossen? true = überall «Anmeldung geschlossen», alle Anmeldeknöpfe weg.
+  // Nächstes Jahr wieder auf false stellen.
+  anmeldungGeschlossen: true,
+
   // Slotr-Link für den Besuch im Chlaushüsli
   hausbesucheDaten: "Freitag, 4. Dezember 2026\nSamstag, 5. Dezember 2026\nSonntag, 6. Dezember 2026",
   // hausbesucheTage: die einzelnen Tage für die Auswahl im Anmeldeformular (Wunschtermin 1. und 2. Wahl)

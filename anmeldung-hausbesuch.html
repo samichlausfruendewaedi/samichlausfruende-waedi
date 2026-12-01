@@ -14,7 +14,7 @@
 <meta property="og:description" content="Anmeldung für einen Hausbesuch des Samichlaus in Wädenswil.">
 <meta property="og:image" content="https://samichlausfruende-waedi.ch/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="stil.css?v=174">
+<link rel="stylesheet" href="stil.css?v=175">
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -44,7 +44,11 @@
     <p><strong>Die Hausbesuche sind dieses Jahr ausgebucht.</strong> Herzlichen Dank für die vielen Anmeldungen! Gerne empfängt Sie der Samichlaus im <a href="chlaushuesli.html">Chlaushüsli</a>. Zur <a href="anmeldung.html">Anmeldung fürs Chlaushüsli</a>.</p>
   </div>
 
-  <div data-nur-wenn-leer="anmeldungAb">
+  <div class="karte hinweis" data-nur-wenn="anmeldungGeschlossen">
+    <p><strong>Die Anmeldung ist für dieses Jahr geschlossen.</strong> Herzlichen Dank für die vielen Anmeldungen!</p>
+  </div>
+
+  <div data-nur-wenn="anmeldungLaeuft">
     <div class="karte" data-nur-wenn-leer="hausbesucheAlleVoll">
       <form action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="1cd1c276-784f-4303-8fb8-d93f177a587a">
@@ -79,8 +83,8 @@
 <footer id="fuss">
   <div class="wrap"><span>© <span data-feld="jahr">2026</span> Samichlausfründe Wädi</span><span><a href="datenschutz.html">Datenschutz</a></span></div>
 </footer>
-<script src="daten.js?v=174"></script>
-<script src="seite.js?v=174"></script>
+<script src="daten.js?v=175"></script>
+<script src="seite.js?v=175"></script>
 <script>
 (function () {
   var tage = (window.DATEN && window.DATEN.hausbesucheTage) || [];

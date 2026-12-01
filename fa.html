@@ -14,7 +14,7 @@
 <meta property="og:description" content="Häufig gestellte Fragen zu Hausbesuchen, Kosten und Anmeldung.">
 <meta property="og:image" content="https://samichlausfruende-waedi.ch/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="stil.css?v=174">
+<link rel="stylesheet" href="stil.css?v=175">
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -74,8 +74,9 @@
   <details>
     <summary>Wie melde ich mich für den Samichlaus an?</summary>
     <div><p data-nur-wenn="anmeldungAb">Anmelden ist ab dem <span data-feld="anmeldungAb"></span> möglich:</p>
-    <p data-nur-wenn-leer="anmeldungAb">Anmelden ist möglich:</p>
-    <ul>
+    <p data-nur-wenn="anmeldungLaeuft">Anmelden ist möglich:</p>
+    <p data-nur-wenn="anmeldungGeschlossen"><strong>Die Anmeldung ist für dieses Jahr geschlossen.</strong></p>
+    <ul data-nur-wenn-leer="anmeldungGeschlossen">
       <li><strong>Chlaushüsli:</strong> mit unserem <a data-link="chlaushuesliLink" href="#" target="_blank" rel="noopener">Online-Formular</a>.</li>
       <li data-nur-wenn-leer="hausbesucheAlleVoll"><strong>Hausbesuch:</strong> auf unserer <a href="anmeldung.html">Anmeldeseite</a>.</li>
       <li data-nur-wenn="hausbesucheAlleVoll"><strong>Hausbesuch:</strong> dieses Jahr ausgebucht.</li>
@@ -88,7 +89,7 @@
 <footer id="fuss">
   <div class="wrap"><span>© <span data-feld="jahr">2026</span> Samichlausfründe Wädi</span><span><a href="datenschutz.html">Datenschutz</a></span></div>
 </footer>
-<script src="daten.js?v=174"></script>
-<script src="seite.js?v=174"></script>
+<script src="daten.js?v=175"></script>
+<script src="seite.js?v=175"></script>
 </body>
 </html>
