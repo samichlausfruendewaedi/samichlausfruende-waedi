@@ -18,6 +18,8 @@
   }
   // Anmeldung geschlossen: «ausgebucht»-Hinweise weg, stattdessen «geschlossen»
   if (D.anmeldungGeschlossen) D.hausbesucheAlleVoll = false;
+  // Dank nach der Saison nur zeigen, bis die Anmeldung wieder öffnet
+  if (!D.anmeldungAb) D.rueckblick = "";
   // Anmeldung läuft: Datum erreicht und nicht geschlossen
   D.anmeldungLaeuft = !D.anmeldungAb && !D.anmeldungGeschlossen;
   document.documentElement.classList.add("js");

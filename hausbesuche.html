@@ -14,7 +14,7 @@
 <meta property="og:description" content="Der Samichlaus besucht Familien in Wädenswil zuhause.">
 <meta property="og:image" content="https://samichlausfruende-waedi.ch/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="stil.css?v=175">
+<link rel="stylesheet" href="stil.css?v=177">
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -36,7 +36,9 @@
 <main id="inhalt" class="wrap">
   <h1>Hausbesuche vom Samichlaus</h1>
   <div class="karte hinweis">
-    <p><strong>Wann:</strong> <span data-feld="hausbesucheDaten"></span></p>
+    <p data-nur-wenn="hausbesucheDaten"><strong>Wann:</strong> <span data-feld="hausbesucheDaten"></span></p>
+    <p data-nur-wenn-leer="hausbesucheDaten"><strong>Wann:</strong> im Dezember, die genauen Daten folgen.</p>
+    <p data-nur-wenn="anmeldungAb"><strong>Anmeldung ab dem <span data-feld="anmeldungAb"></span>.</strong></p>
     <p data-nur-wenn="hausbesucheAlleVoll"><strong>Die Hausbesuche sind dieses Jahr ausgebucht.</strong> Herzlichen Dank für die vielen Anmeldungen! Gerne empfängt Sie der Samichlaus im <a href="chlaushuesli.html">Chlaushüsli</a>.</p>
     <p data-nur-wenn="anmeldungGeschlossen"><strong>Die Anmeldung ist für dieses Jahr geschlossen.</strong> Herzlichen Dank für die vielen Anmeldungen!</p>
   </div>
@@ -74,7 +76,7 @@
 <footer id="fuss">
   <div class="wrap"><span>© <span data-feld="jahr">2026</span> Samichlausfründe Wädi</span><span><a href="datenschutz.html">Datenschutz</a></span></div>
 </footer>
-<script src="daten.js?v=175"></script>
-<script src="seite.js?v=175"></script>
+<script src="daten.js?v=177"></script>
+<script src="seite.js?v=177"></script>
 </body>
 </html>

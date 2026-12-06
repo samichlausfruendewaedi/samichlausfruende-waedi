@@ -249,6 +249,7 @@ input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-o
 .held-ober { margin: 0 0 .3rem; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; opacity: .9; }
 .held-text p { margin: 0; }
 .held-hinweis { display: inline-block; background: var(--rot); color: #fff; font-weight: 700; padding: 6px 14px; }
+.held-text .held-dank { max-width: 34rem; margin: 0 0 .9rem; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
 main.start { padding-top: 1.6rem; }
 .bildkarte { display: flex; flex-direction: column; padding: 0; text-decoration: none; color: var(--text); overflow: hidden; }
 .bildkarte img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .5s ease; }
